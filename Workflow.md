@@ -121,5 +121,5 @@ A technician need to handle the case to T.A by **submitting** `Evaluation Summar
 | Scan verify or new scan (After CDOP check) | ✅ |
 | Remake reason (After check with Analyst) | ✅ |
 | Bad scan (missing scan data) | ✅ |
-| [Root tip left](special-cases) | ✅ |
+| [Root tip left](https://github.com/lieuvu/VPX-Info/wiki/bridge-with-root-tip-or-tooth-not-extracted) | ✅ |
 | Suggest different material | ✅ |
