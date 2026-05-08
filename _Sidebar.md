@@ -16,7 +16,7 @@
 ### [Internal Pin Model](internal-pin-model)
 ### [Routing Cases](routing-cases)
 ### Special Cases
-- [Bridge with root tip not extracted](bridge-with-root-tip-not-extracted)
+- [Bridge with root tip/tooth not extracted](bridge-with-root-tip-or-tooth-not-extracted)
 - [3/4 Crown](three-fourths-crown)
 - [Implant Case](implant-case)
 - [Partial Case](partial-case)
