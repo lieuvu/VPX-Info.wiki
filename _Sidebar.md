@@ -4,7 +4,7 @@
 - [Pink Porcelain](pink-porcelain)
 - [Dwax Files](dwax-files)
 - [Shade Requests](shade-requests)
-- [Tight Fit/Enhance Retention](tight-fit---enhance-retention)
+- [Tight Fit/Enhance Retention](Tight-Fit-‐-Enhance-Retention)
 - [Dr Approval Margin](dr-approval-margin)
 - [Partial Case](partial-case)
 - [3/4 Crown](three-fourths-crown)
