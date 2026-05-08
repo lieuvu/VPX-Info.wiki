@@ -8,7 +8,7 @@
 - [Dr Approval Margin](dr-approval-margin)
 - [Partial Case](partial-case)
 - [3/4 Crown](three-fourths-crown)
-- [Bridge with root tip not extracted](bridge-with-root-tip-not-extracted)
+- [Bridge with root tip/tooth not extracted](bridge-with-root-tip-or-tooth-not-extracted)
 - [Different Materials](different-materials)
 - [Rest](rest)
 ### [Clearance Space](clearance-space)
